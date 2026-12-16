@@ -667,6 +667,15 @@ img {
   resize: vertical;
 }
 
+/* Honeypot: off-screen rather than display: none, which some bots skip */
+.form-trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 .form-status {
   margin-top: 16px;
   font-weight: 700;
